@@ -13,7 +13,7 @@ public class Main {
         Food[] products = {meat, redApples, greenApples};
         ShoppingCart cart = new ShoppingCart(products);
 
-        System.out.println("Без скидки: " + cart.getTotalPriseWithoutSale());
+        System.out.println("Без скидки: " + cart.getTotalPriсeWithoutSale());
         System.out.println("Со скидкой: " + cart.getTotalPriceWithSale());
         System.out.println("Вегитарианские без скидки: " + cart.getVegetarianTotalPriceWithoutSale());
     }

@@ -1,17 +1,17 @@
 package service;
 
-import model.Discountable;
+// Убрала импорт model.Discountable
 import model.Food;
 
 
 public class ShoppingCart {
-public Food[] product;
+    private Food[] product; // сделала private
 
-public ShoppingCart(Food[] product) {
-    this.product = product;
+    public ShoppingCart(Food[] product) { //добавлены отступы
+        this.product = product;
 }
 
-public double getTotalPriseWithoutSale(){ // Получить общую сумму товаров без скидки
+public double getTotalPriсeWithoutSale(){ // Получить общую сумму товаров без скидки Исправлена опечатка
     double total = 0;
     for (int i = 0; i < product.length; i++) {
         total = total + product[i].getGeneralPrice();

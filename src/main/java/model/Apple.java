@@ -3,10 +3,9 @@ package model;
 import model.constants.Colour;
 import model.constants.Discount;
 
-public class Apple extends Food implements Discountable{
+public class Apple extends Food { // убрала implements Discountable
 
-    public String color;
-
+   private String color; // Сделала private вместо public
 
     public Apple(int amount, double price, String color) {
         super(amount, price, true);
